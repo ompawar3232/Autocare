@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "131701845533",
+    "project_id": "autocare-635c4",
+    "storage_bucket": "autocare-635c4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:131701845533:android:91f545742b70a22fc4a0f4",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCwtYgZrirzITOFbxSp4WWDWOJ7-NZsz-A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
